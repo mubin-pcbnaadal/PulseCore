@@ -1,4 +1,4 @@
-# CT_ESP32 — Wearable Core Temperature Monitor
+# PulseCore — Wearable Core Temperature Monitor
 
 Hardware design for a wrist-worn, multi-sensor physiological monitor built around the **ESP32-WROOM-32E**. The board fuses heart-rate (PPG), skin-contact temperature, and ambient temperature/humidity readings to drive a research-backed **core body temperature estimation** pipeline (ECTemp™-style heart-rate-to-core-temperature algorithm), with on-device alerting via buzzer and RGB LED.
 
@@ -31,7 +31,8 @@ The MAX30101 runs on a separate 1.8 V rail and is bridged onto the main 3.3 V I�
 ## Repository contents
 
 ```
-ESP32_CT-main/
+PulseCore/
+├── LICENSE                       MIT license
 ├── CT_ESP32.PrjPcb              Altium project file
 ├── CT_ESP32.PrjPcbStructure      Project structure definition
 ├── CT_ESP32.IntLib               Integrated component library (symbols/footprints/models)
@@ -77,4 +78,4 @@ First hardware revision. Firmware (sensor acquisition, the Kalman/sigmoid core-t
 
 ## License
 
-Add a license of your choice before publishing (e.g. MIT/CERN-OHL for hardware).
+Released under the [MIT License](LICENSE).
